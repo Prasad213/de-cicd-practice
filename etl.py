@@ -7,4 +7,6 @@ def transform_orders(orders):
         for order in orders
         if order["amount"] >= 0
     ]
-    
+
+def validate_order(order):
+    return order["order_id"] is not None
