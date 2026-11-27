@@ -5,7 +5,7 @@ def transform_orders(orders):
             "amount": order["amount"]
         }
         for order in orders
-        if order["amount"] >= 0
+        if order["amount"] >= 200
     ]
 
 def validate_order(order):
